@@ -1,0 +1,62 @@
+[package]
+name = "safas-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name"]
+description = "Sedimentation and Floc Analysis Software - Rust Edition"
+license = "MIT"
+repository = "https://github.com/yourusername/safas-rs"
+readme = "README.md"
+keywords = ["sedimentation", "flocculation", "image-analysis", "particle-tracking"]
+categories = ["science", "multimedia::video", "gui"]
+
+[dependencies]
+# GUI Framework - egui 0.22 has plotting built-in (egui::plot module)
+eframe = "0.22"
+egui = "0.22"
+egui_extras = { version = "0.22", features = ["image"] }
+
+# Pin home crate to avoid Rust 1.88 requirement
+home = "=0.5.5"
+
+# Image Processing
+image = { version = "0.24", default-features = false, features = ["png", "jpeg", "bmp", "tiff"] }
+imageproc = "0.23"
+
+# Numerical computing
+ndarray = "0.15"
+nalgebra = "0.32"
+
+# Data handling
+serde = { version = "1.0", features = ["derive"] }
+serde_yaml = "0.9"
+serde_json = "1.0"
+
+# Excel export
+rust_xlsxwriter = "0.64"
+
+# File dialogs
+native-dialog = "0.6"
+
+# Logging
+log = "0.4"
+env_logger = "0.10"
+
+# Error handling
+anyhow = "1.0"
+thiserror = "1.0"
+
+# Parallel processing
+rayon = "1.8"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+[profile.dev]
+opt-level = 1
+
+[[bin]]
+name = "safas"
+path = "src/main.rs"
