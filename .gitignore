@@ -1,0 +1,136 @@
+# ===========================
+# Rust
+# ===========================
+
+# Build directory
+/target/
+
+# Cargo.lock is included for binaries, excluded for libraries
+# Since this is an application, we include it
+# Cargo.lock
+
+# Backup files from cargo fmt
+**/*.rs.bk
+
+# MSVC Windows builds
+*.pdb
+
+# ===========================
+# IDE / Editors
+# ===========================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (CLion, IntelliJ, RustRover)
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+
+# Emacs
+*~
+\#*\#
+.#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ===========================
+# Operating Systems
+# ===========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ===========================
+# Build Outputs
+# ===========================
+
+# Executables
+*.exe
+*.exe~
+*.out
+*.app
+
+# Libraries
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+
+# Object files
+*.o
+*.obj
+
+# ===========================
+# Application Specific
+# ===========================
+
+# Output files from SAFAS analysis
+*.xlsx
+output/
+results/
+
+# Test images/videos (user data)
+test_data/
+test_videos/
+test_images/
+frames/
+
+# Configuration (user-specific)
+config.yml
+config.yaml
+*.local.yml
+
+# Log files
+*.log
+logs/
+
+# ===========================
+# Miscellaneous
+# ===========================
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Coverage reports
+*.gcno
+*.gcda
+*.gcov
+coverage/
+tarpaulin-report.html
+
+# Benchmark results
+criterion/
+
+# Documentation build
+/doc/
+target/doc/
