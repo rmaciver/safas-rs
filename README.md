@@ -3,7 +3,7 @@
 **Sedimentation and Floc Analysis Software — Rust Edition**
 
 <p align="center">
-  <img src="docs/safas_logo.png" alt="SAFAS Logo" width="200"/>
+  <img src="docs/safas_logo.jpg" alt="SAFAS Logo" width="200"/>
 </p>
 
 SAFAS-RS is a complete rewrite of [SAFAS](https://github.com/rmaciver/safas) in Rust, providing the same powerful floc analysis capabilities with improved performance and easier deployment.
