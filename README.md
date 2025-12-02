@@ -3,7 +3,7 @@
 **Sedimentation and Floc Analysis Software — Rust Edition**
 
 <p align="center">
-  <img src="docs/safas_logo.png" alt="SAFAS Logo" width="450"/>
+  <img src="docs/safas_logo.jpg" alt="SAFAS Logo" width="450"/>
 </p>
 
 
